@@ -2,7 +2,7 @@
 
 # Luka Golubovic
 
-Software engineer in Belgrade. I have shipped production software since 2021, mostly in Go, TypeScript, and React.
+Software engineer/SRE/DevOps. I have shipped production software since 2021, mostly in Go, TypeScript, and React.
 
 I am finishing a Software Engineering BSc at Metropolitan University Belgrade, expected in 2027.
 
